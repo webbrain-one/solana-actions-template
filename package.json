@@ -15,7 +15,7 @@
 	},
 	"keywords": [],
 	"author": "",
-	"license": "ISC",
+	"license": "MIT",
 	"dependencies": {
 		"@solana/actions": "^1.1.2",
 		"@solana/spl-token": "^0.4.7",
